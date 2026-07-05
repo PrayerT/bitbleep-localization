@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BitBleep Localization — Simplified Chinese for Indie Games</title>
+<meta name="description" content="Native-quality Simplified Chinese localization for indie games. Free store-page sample, per-game terminology base, UI length checks, transparent per-word pricing.">
+<style>
+  :root{
+    --bg:#070912; --panel:#0d1120; --panel2:#111730;
+    --text:#e8ecf8; --muted:#9aa3c0; --accent:#5eead4; --accent2:#f0abfc;
+    --line:#1e2745;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{padding:64px 0 48px;text-align:center;background:radial-gradient(ellipse 70% 50% at 50% 0%,#14204a 0%,transparent 70%)}
+  .logo{font-weight:800;letter-spacing:.08em;color:var(--accent);font-size:14px;text-transform:uppercase}
+  h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:14px 0 12px;font-weight:800}
+  h1 em{font-style:normal;color:var(--accent)}
+  .sub{color:var(--muted);max-width:620px;margin:0 auto;font-size:17px}
+  .stat{display:inline-block;margin-top:22px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;color:var(--accent2);font-size:14px}
+  section{padding:36px 0;border-top:1px solid var(--line)}
+  h2{font-size:22px;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .card b{display:block;margin-bottom:6px;color:var(--accent)}
+  .card p{color:var(--muted);font-size:14.5px}
+  .sample{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:14px}
+  .sample .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:12px}
+  @media(max-width:640px){.pair{grid-template-columns:1fr}}
+  .pair .lang{font-size:12px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+  .pair blockquote{font-size:15.5px;border-left:3px solid var(--accent);padding-left:12px}
+  .pair .zh blockquote{border-left-color:var(--accent2)}
+  .note{color:var(--muted);font-size:13.5px;margin-top:12px}
+  ol.steps{counter-reset:s;list-style:none;display:grid;gap:10px;margin-top:6px}
+  ol.steps li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--muted);font-size:15px}
+  ol.steps li::before{counter-increment:s;content:counter(s);display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#06281f;font-weight:700;align-items:center;justify-content:center;margin-right:10px;font-size:13px}
+  ol.steps li b{color:var(--text)}
+  .price{display:flex;gap:14px;flex-wrap:wrap;margin-top:6px}
+  .price .card{flex:1;min-width:240px}
+  .price .amount{font-size:26px;font-weight:800;color:var(--text)}
+  .cta{padding:52px 0 72px;text-align:center;border-top:1px solid var(--line)}
+  .btn{display:inline-block;background:var(--accent);color:#06281f;font-weight:700;padding:14px 30px;border-radius:10px;text-decoration:none;font-size:16px}
+  .btn:hover{filter:brightness(1.1)}
+  .cta p{color:var(--muted);margin-top:14px;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:26px 0;text-align:center;color:var(--muted);font-size:13px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">BitBleep Localization</div>
+    <h1>Your game's biggest untapped market<br>speaks <em>Simplified Chinese</em></h1>
+    <p class="sub">Native-quality Simplified Chinese localization for indie games — store pages and full in-game text. Judge us by the work: the first sample is always free.</p>
+    <div class="stat">Simplified Chinese is Steam's #1 player language — and most indie games still ship without it</div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What every project ships with</h2>
+    <div class="grid">
+      <div class="card"><b>Genre-true prose</b><p>Arcade text reads punchy, narrative text reads literary. Terminology follows what Chinese Steam players actually say — not dictionary Chinese.</p></div>
+      <div class="card"><b>Per-game terminology base</b><p>Every item, skill and UI string mapped once, kept consistent everywhere — delivered to you with the translation.</p></div>
+      <div class="card"><b>UI &amp; length checks</b><p>Chinese runs shorter than English — but line-breaks and font fallbacks bite. We flag overflow risks string by string.</p></div>
+      <div class="card"><b>Free revisions</b><p>If any line doesn't read natively, we rework it until it does. You never have to take quality on faith.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Sample — our own release</h2>
+    <div class="sample">
+      <span class="tag">Orbit Warden · Arcade / Reflex (our own title)</span>
+      <div class="pair">
+        <div>
+          <div class="lang">English</div>
+          <blockquote>Spin your energy shield around the core and deflect the neon shards before they break through — chain the ricochets for combo mayhem. One-touch controls, 30-second runs, endless score-chase.</blockquote>
+        </div>
+        <div class="zh">
+          <div class="lang">简体中文</div>
+          <blockquote>旋转能量护盾守住核心，赶在霓虹碎片击穿防线前将它们尽数弹开——借力打力引发连锁弹射，连击爆表。单指操作，一局三十秒，刷分停不下来。</blockquote>
+        </div>
+      </div>
+      <p class="note">Want proof in your genre? Send us your Steam page — we'll translate your store description free, no strings attached. Show it to any Chinese-speaking player you trust.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><b>Send your Steam page.</b> That's it — a link is enough to start.</li>
+      <li><b>Free sample within 48h.</b> Your store description in Simplified Chinese, yours to keep either way.</li>
+      <li><b>Flat quote.</b> Transparent per-word pricing on your actual text export. No subscriptions, no minimums.</li>
+      <li><b>Delivery.</b> Translated strings in your format, terminology base included, revision pass on request.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <div class="price">
+      <div class="card"><b>Store page package</b><div class="amount">$100–300</div><p>Full Steam store presence: description, features, capsule text. Flat price by page size.</p></div>
+      <div class="card"><b>Full in-game text</b><div class="amount">per word</div><p>Quoted on your actual word count after the free sample. Terminology base and UI length report included.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <a class="btn" href="mailto:prayer0718@gmail.com?subject=Free%20Chinese%20sample%20for%20my%20game">Get your free store-page sample</a>
+    <p>prayer0718@gmail.com · replies within 24h</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">BitBleep · <a href="https://bitbleep.itch.io">bitbleep.itch.io</a> · © 2026</div>
+</footer>
+</body>
+</html>
